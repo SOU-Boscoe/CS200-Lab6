@@ -1,0 +1,8 @@
+Python,12
+Java,7
+C++,9
+Javascript,15
+HTML,6
+CSS,8
+SQL,5
+Linux,4
